@@ -276,7 +276,7 @@ Odsek 5 zavádza legislatívnu skratku „cesta“ pre pozemnú komunikáciu a p
 
 Príklad: Na vozovke pred školou je namaľovaná značka najvyššej dovolenej rýchlosti 30 km/h. Ak chýba zodpovedajúca zvislá značka, vodorovné vyobrazenie samo neznamená obmedzenie rýchlosti; plní len upozorňovaciu funkciu.
 
-Vzory iných čiar, nápisov a symbolov podľa odseku 5 sú podľa § 29 ods. 2 obsiahnuté v predpisoch schválených Ministerstvom dopravy a výstavby Slovenskej republiky.
+Grafické vzory takýchto iných čiar, nápisov a symbolov neobsahuje vyhláška, ale technické predpisy, na ktoré odkazuje § 29 ods. 2.
 
 ### § 11
 
